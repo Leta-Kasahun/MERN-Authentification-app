@@ -1,5 +1,8 @@
 {
   "dependencies": {
-    "mongodb": "^6.20.0"
+    "@tailwindcss/vite": "^4.1.13",
+    "mongodb": "^6.20.0",
+    "react-router-dom": "^7.9.1",
+    "tailwindcss": "^4.1.13"
   }
 }
